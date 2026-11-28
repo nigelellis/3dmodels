@@ -6,6 +6,7 @@ Owner: Nigel Ellis <nigel@dooger.org>. Printer: Prusa CoreOne.
 | Project | Folder |
 |---|---|
 | Wolf Tooth LoneWolf chainguide head (extended) | `wolftooth-lonewolf-chainguide/` |
+| Split escutcheon, 2" ABS pipe through cabinet floor | `pipe-escutcheon/` |
 
 ## Committing
 
@@ -50,6 +51,15 @@ A **new revision** is any change Nigel intends to print and commit as the next v
 - **Leading edge:** stays parallel to the chain (`CHAIN_ANGLE`). The extended pad ends are curved (`PAD_END_R = 5`).
 - **Measurements** (calipers and the photo fit) are in the project README. Don't change them without a new measurement from Nigel.
 - **Material:** ASA (rev 1 printed in ASA); PETG is the alternative.
+
+## Scope
+
+- **Only change the project being worked on.** Never edit, reformat or re-permission files in other project folders, even to apply a repo-wide convention.
+
+## Python scripts
+
+- Every runnable `.py` file in the project being worked on starts with `#!/usr/bin/env python3` and is executable (`chmod +x`).
+  Exceptions: import-only modules, Blender-only scripts, and archived copies under `revisions/`.
 
 ## Gotchas
 
