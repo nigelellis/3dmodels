@@ -1,6 +1,8 @@
 # Wolf Tooth LoneWolf chainguide head — extended replacement
 
-A dropin replacement for the stock WolfTooth LoneWolf head that extends the bottom face of the guide by 5mm for 36T chainrings.  A 5mm drop gets the face of the guide to the 2mm gap recommended by WolfTooth.
+A dropin replacement for the stock WolfTooth LoneWolf head that extends the bottom face of the guide by 5mm for 36T chainrings. A 5mm drop gets the face of the guide to the 2mm gap recommended by WolfTooth.
+
+<img src="./reference/photos/16_v2_print_front.jpeg"/>
 
 https://github.com/user-attachments/assets/209d09b5-f683-4fde-ae39-525db8d50e29
 
@@ -8,22 +10,22 @@ https://github.com/user-attachments/assets/209d09b5-f683-4fde-ae39-525db8d50e29
 
 ## Layout
 
-| Path | What's there |
-|---|---|
-| `lonewolf_head.py` | The parametric model (CadQuery). All dimensions are at the top. |
-| `models/` | Printable STL + editable STEP for 0 mm (stock), +3 mm and +5 mm |
-| `renders/` | Contact sheet, extension comparison, parameter diagram, photo overlay, turntable |
-| `reference/photos/` | The photos and caliper readings the model was measured from |
-| `reference/fit/` | Outline fit result from the straight-on photo (scale, fitted points) |
-| `tools/` | Render, diagram and fitting scripts; `build_all.py` regenerates everything |
-| `revisions/` | Earlier printed revisions, one folder each (`rev1/`, …) |
+| Path                | What's there                                                                     |
+| ------------------- | -------------------------------------------------------------------------------- |
+| `lonewolf_head.py`  | The parametric model (CadQuery). All dimensions are at the top.                  |
+| `models/`           | Printable STL + editable STEP for 0 mm (stock), +3 mm and +5 mm                  |
+| `renders/`          | Contact sheet, extension comparison, parameter diagram, photo overlay, turntable |
+| `reference/photos/` | The photos and caliper readings the model was measured from                      |
+| `reference/fit/`    | Outline fit result from the straight-on photo (scale, fitted points)             |
+| `tools/`            | Render, diagram and fitting scripts; `build_all.py` regenerates everything       |
+| `revisions/`        | Earlier printed revisions, one folder each (`rev1/`, …)                          |
 
 ## Version log
 
-| Rev | Date | Changes |
-|---|---|---|
-| 2 | 2026-11-27 | After test-fitting the first +5 mm print (ASA): oval tilted 4° back so the bottom sits parallel to the chain; curved pad ends (R 5); hole clearance +0.1 mm; 1 mm rounding on square edges and 0.5 mm on the hole rims; photo overlay check (`renders/overlay_revision2.png`) added to every build; turntable and detail views show +5 mm; MIT license. |
-| 1 | 2026-11-25 | First printed version (+5 mm): outline measured from photos and calipers, leading edge parallel to the chain, 2.2 mm bevels on the base plate, 0/3/5 mm variants. Archived in `revisions/rev1/`. |
+| Rev | Date       | Changes                                                                                                                                                                                                                                                                                                                                                 |
+| --- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2   | 2026-11-27 | After test-fitting the first +5 mm print (ASA): oval tilted 4° back so the bottom sits parallel to the chain; curved pad ends (R 5); hole clearance +0.1 mm; 1 mm rounding on square edges and 0.5 mm on the hole rims; photo overlay check (`renders/overlay_revision2.png`) added to every build; turntable and detail views show +5 mm; MIT license. |
+| 1   | 2026-11-25 | First printed version (+5 mm): outline measured from photos and calipers, leading edge parallel to the chain, 2.2 mm bevels on the base plate, 0/3/5 mm variants. Archived in `revisions/rev1/`.                                                                                                                                                        |
 
 The current revision lives at the top level (`lonewolf_head.py`, `models/`, `renders/`). Earlier revisions are kept in full under `revisions/rev<N>/`: the model script, README, STL/STEP files and renders as they were printed.
 
@@ -74,11 +76,11 @@ Coordinates are (x, z) mm from the hole centre, looking down the hole, with the 
 - **Raised pad:** its bottom is squared off parallel to the chain and moved `EXTENSION` mm toward it.
 - **Unchanged:** the hole, the top, the pad side corners and the fin tip.
 
-| Version | Front-view height | Gap to chain |
-|---|---|---|
-| 0 (stock) | 25.0 | 7.4 |
-| +3 | 32.7 | 4.4 |
-| +5 (target) | 34.6 | 2.5 |
+| Version     | Front-view height | Gap to chain |
+| ----------- | ----------------- | ------------ |
+| 0 (stock)   | 25.0              | 7.4          |
+| +3          | 32.7              | 4.4          |
+| +5 (target) | 34.6              | 2.5          |
 
 ## Revision 2: after the first +5 print (ASA)
 
