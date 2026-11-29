@@ -2,7 +2,7 @@
 
 A dropin replacement for the stock WolfTooth LoneWolf head that extends the bottom face of the guide by 5mm for 36T chainrings. A 5mm drop gets the face of the guide to the 2mm gap recommended by WolfTooth.
 
-<img src="./reference/photos/16_v2_print_front.jpeg"/>
+<img src="./reference/photos/16_v2_print_front.jpeg" alt="Alt text 1" width="48%" />
 
 https://github.com/user-attachments/assets/209d09b5-f683-4fde-ae39-525db8d50e29
 
